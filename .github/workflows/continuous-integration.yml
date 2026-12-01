@@ -93,7 +93,7 @@ jobs:
             10.0.x
 
       - name: Setup GitVersion
-        uses: gittools/actions/gitversion/setup@v4
+        uses: gittools/actions/gitversion/setup@v5
         with:
           versionSpec: 6.x
 
@@ -141,7 +141,7 @@ jobs:
 
       - name: Determine version
         id: version
-        uses: gittools/actions/gitversion/execute@v4
+        uses: gittools/actions/gitversion/execute@v5
 
       - name: Build code
         run: >
